@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>3abh website</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header class="site-header">
+    <div class="topbar">
+      <div class="contact">
+        <img src="./3abh.png" alt="" height="60px" width="60px">
+        <span class="phone">+234 8177 338 887</span>
+        <span class="email">Kings.abhulimen@gmail.com</span>
+      </div>
+      <button id="quoteBtn" class="btn small">Get Quote</button>
+    </div>
+
+    <nav class="main-nav">
+      <a class="logo" href="#">3ABH</a>
+      <button id="navToggle" class="nav-toggle" aria-label="Toggle navigation">☰</button>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li class="has-sub"><a href="#company">Company</a>
+          <ul class="sub">
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#mandate">Our Service Mandate</a></li>
+          </ul>
+        </li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <div class="hero-inner">
+        <h1>MISSION STATEMENT</h1>
+        <p>ABH Investment Company Limited is dedicated to enhancing communities through sustainable real estate development, innovative agricultural practices,
+             and exceptional support services, while delivering long-term value to our stakeholders</p><br>
+        <h1>VISION STATEMENT</h1>
+        <p>To be a leading force in transforming industries and improving lives by fostering sustainable growth in real estate and agriculture,
+             and setting the standard for excellence in support services.</p>
+        <div class="hero-ctas">
+          <a class="btn" href="#services">Learn more</a>
+          <a class="btn ghost" href="#contact">Contact us</a>
+        </div>
+      </div>
+      <div class="hero-image" aria-hidden="true">
+        <!-- placeholder; replace with real hero image -->
+        <img src="https://via.placeholder.com/640x360?text=Hero+Image" alt="" />
+      </div>
+    </section>
+
+    <!-- Quick stats -->
+    <section class="stats">
+      <div class="stat">
+        <div class="stat-number">0</div>
+        <div class="stat-label">Industries Served</div>
+      </div>
+      <div class="stat">
+        <div class="stat-number">0%</div>
+        <div class="stat-label">Client Satisfaction</div>
+      </div>
+      <div class="stat">
+        <div class="stat-number">0+</div>
+        <div class="stat-label">Projects Developed</div>
+      </div>
+      <div class="stat">
+        <div class="stat-number">0%</div>
+        <div class="stat-label">Product Quality</div>
+      </div>
+    </section>
+
+    <!-- What we do / services -->
+    <section id="services" class="services">
+      <header class="section-header">
+        <h2>What We Do</h2>
+        <p>At 3ABH, we are dedicated to creating sustainable value across multiple sectors. 
+            Our core expertise spans Agriculture, Real Estate, and Support Services, 
+            allowing us to deliver integrated solutions that meet the evolving needs of individuals, businesses, and communities.<br><br>
+           Through this multi-sectoral approach, we empower growth, improve quality of life, and contribute to the sustainable development of the communities we serve.</p>
+      </header>
+
+      <div class="service-grid">
+        <article class="service-card">
+          <img src="./real es.jpeg" alt="Real Estate" />
+          <h3>Real Estate Services</h3>
+          <p> To Engage In The Business Of Real Estate Development, Including The
+              Acquisition, Development, Leasing, And Management Of Residential, Commercial, And Industrial
+              Properties. To Act As Real Estate Agents, Brokers, And Property Consultants In The Buying,
+              Selling, And Leasing Of Properties. To Construct, Renovate, And Manage Buildings, Estates, And
+              Other Real Property.</p>
+          <a class="link" href="#">Read More</a>
+        </article>
+
+        <article class="service-card">
+          <img src="./agrishow-ia-tecnolocias-agronegocio.jpg" alt="Agriculture" />
+          <h3>Agricultural Services</h3>
+          <p>To Engage In Agricultural Production, Including Crop Farming, Livestock
+             Rearing, Aquaculture, And Agroforestry. To Provide Farm Management, Agricultural Consultancy,
+             And Agribusiness Support Services. To Engage In The Processing, Packaging, And Marketing Of
+             Agricultural Products. To Promote Sustainable Farming Practices And Agro-based Solutions For
+             Rural And Urban Communities.</p>
+          <a class="link" href="#">Read More</a>
+        </article>
+
+        <article class="service-card">
+          <img src="./portrait-young-customer-service-executive-260nw-1575493534.webp" alt="services" />
+          <h3>Support Services</h3>
+          <p> To Offer Training, Capacity Building, And Advisory Services Related To Real
+              Estate And Agricultural Development. To Collaborate With Individuals, Organizations, And
+              Governmental Bodies For The Promotion And Development Of Real Estate And Agricultural
+              Projects.</p>
+          <a class="link" href="#">Read More</a>
+        </article>
+
+        <article class="service-card">
+          <img src="./doc-businessman-handshake-purple_i.webp" alt="general" />
+          <h3>General</h3>
+          <p>To Carry Out All Other Activities Incidental Or Related To The Above Objectives, As May
+             Be Required For The Effective Operation Of The Business. To Borrow, Raise, Or Secure Funds
+             Necessary For The Realization Of The Company's Objectives.</p>
+          <a class="link" href="#">Read More</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Request a quote -->
+    <section id="quote" class="quote-section">
+      <div class="quote-inner">
+        <h2>Request a Quote</h2>
+        <form id="quoteForm" class="quote-form">
+          <label for="serviceSelect">Select Service</label>
+          <select id="serviceSelect" name="service">
+            <option>Commercial Crop Production</option>
+            <option>Property Development</option>
+            <option>Agro-Processing & Value Addition</option>
+            <option>Business Support & Consultancy</option>
+            <option>Property Sales & Leasing</option>
+            <option>Project Management & Outsourcing</option>
+            <option>Facility & Estate Management</option>
+          </select>
+
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" placeholder="Full name" required/>
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required/>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Tell us about your requirement"></textarea>
+
+          <div class="form-actions">
+            <button type="submit" class="btn">Submit</button>
+            <button type="button" id="resetBtn" class="btn ghost">Reset</button>
+          </div>
+
+          <div id="formStatus" class="form-status" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Company intro -->
+    <section id="company" class="company">
+      <h2>Welcome To 3ABH Company</h2>
+      <p>3ABH was established in 2025 by technically and commercially minded professionals.</p>
+      <a class="btn" href="#about">About Company</a>
+    </section>
+  </main>
+
+  <!-- Footer / contact -->
+  <footer id="contact" class="site-footer">
+    <div class="footer-inner">
+      <div class="brand">
+        <h3>3ABH Company</h3>
+        <p>12A Road 2, Housing Estate Rumuibekwe, Port Harcourt, Rivers, Nigeria</p>
+      </div>
+
+      <div class="contact-list">
+        <p><strong>Phone:</strong> +234 8177 338 887</p>
+        <p><strong>Email:</strong> King.abhulimen@gmail.com</p>
+        <p><strong>Hours:</strong> Mon - Fri: 9:00am to 6:00pm</p>
+      </div>
+    </div>
+
+    <div class="copyright">
+      © 2025 3ABH Company. All rights reserved.
+      <a href="#" class="small-link">Privacy</a>
+      <a href="#" class="small-link">Contact</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
